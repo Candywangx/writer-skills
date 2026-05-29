@@ -1,0 +1,4 @@
+interface:
+  display_name: "Contract Final Review"
+  short_description: "合同、任务书、委托业务文件和申报交付稿最终风险格式质检"
+  default_prompt: "Use $contract-final-review to perform final risk, format, DOCX, and multi-file consistency checks before delivery."
