@@ -13,28 +13,28 @@ npm i skills@latest -g
 仅列出可用 skills：
 
 ```bash
-npx skills add https://github.com/YOUR_ACCOUNT/writer-skills --list
+npx skills add https://github.com/Candywangx/writer-skills --list
 ```
 
 安装全部 skills：
 
 ```bash
-npx skills add https://github.com/YOUR_ACCOUNT/writer-skills
+npx skills add https://github.com/Candywangx/writer-skills
 ```
 
 安装指定 skill：
 
 ```bash
-npx skills add https://github.com/YOUR_ACCOUNT/writer-skills --skill contract-final-review
+npx skills add https://github.com/Candywangx/writer-skills --skill contract-final-review
 ```
 
 全局安装：
 
 ```bash
-npx skills add https://github.com/YOUR_ACCOUNT/writer-skills -g
+npx skills add https://github.com/Candywangx/writer-skills -g
 ```
 
-创建 GitHub 仓库后，把 `YOUR_ACCOUNT` 替换成你的账号或组织名。
+仓库地址：<https://github.com/Candywangx/writer-skills>
 
 ## 已包含的 Skills
 

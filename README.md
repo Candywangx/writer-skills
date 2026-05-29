@@ -13,28 +13,28 @@ npm i skills@latest -g
 List available skills:
 
 ```bash
-npx skills add https://github.com/YOUR_ACCOUNT/writer-skills --list
+npx skills add https://github.com/Candywangx/writer-skills --list
 ```
 
 Install all skills:
 
 ```bash
-npx skills add https://github.com/YOUR_ACCOUNT/writer-skills
+npx skills add https://github.com/Candywangx/writer-skills
 ```
 
 Install one skill:
 
 ```bash
-npx skills add https://github.com/YOUR_ACCOUNT/writer-skills --skill contract-final-review
+npx skills add https://github.com/Candywangx/writer-skills --skill contract-final-review
 ```
 
 Install globally:
 
 ```bash
-npx skills add https://github.com/YOUR_ACCOUNT/writer-skills -g
+npx skills add https://github.com/Candywangx/writer-skills -g
 ```
 
-Replace `YOUR_ACCOUNT` after creating the GitHub repository.
+Repository: https://github.com/Candywangx/writer-skills
 
 ## Skills
 
